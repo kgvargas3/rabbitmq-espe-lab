@@ -1,0 +1,21 @@
+{
+  "name": "rabbitmq-espe-lab",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "setup": "node src/setup.js",
+    "publish": "node src/publisher.js",
+    "consume:matriz": "node src/consumers/consumer-matriz.js",
+    "consume:latacunga": "node src/consumers/consumer-latacunga.js",
+    "consume:santo": "node src/consumers/consumer-santo-domingo.js",
+    "consume:alerts": "node src/consumers/consumer-alerts.js",
+    "consume:dlq": "node src/consumers/consumer-dlq.js",
+    "start:api": "node src/http-api.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.4",
+    "dotenv": "^17.2.1",
+    "express": "^4.19.2",
+    "yargs": "^17.7.2"
+  }
+}
